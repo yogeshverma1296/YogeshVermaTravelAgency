@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yogesh Verma Travel Agency</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="header">
+      <div id="logo">
+        <img src="images/logo.png" alt="logo" width="100px" />
+        <h2>Yogesh Verma Travel Agency</h2>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#mainsection">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!-- mainsection -->
+      <section id="mainsection">
+        <div id="mainsectioncontent">
+          <h1>Yogesh Verma Travel Agency</h1>
+          <p>Your trusted partner for unforgettable travel experiences.</p>
+        </div>
+      </section>
+
+      <!-- about us -->
+      <section class="aboutus">
+        <div id="about">
+          <h2>About Us</h2>
+          <p>
+            Yogesh Verma Travel Agency, established in 2025, has been operating
+            across Punjab, providing travel visa services and travel packages to
+            over 1,000 customers for destinations including Germany, Singapore,
+            and New York.
+          </p>
+          <p>
+            Yogesh Verma Travel Agency offers wonderful travel packages for
+            those who love to explore new places. You can enjoy a 7-day fun trip
+            to Berlin for just ₹1,00,000, a 7-day exciting trip to Singapore for
+            just ₹70,000, or a 7-day amazing trip to New York for just
+            ₹1,50,000. The agency provides comfortable travel arrangements,
+            excellent service, and a memorable experience for every traveler.
+            Choose Yogesh Verma Travel Agency to make your next vacation
+            enjoyable and worry-free.
+          </p>
+        </div>
+        <div>
+          <img src="images/logo.png" alt="logo of Yogesh Verma Travel Agency" width="200px"/>
+        </div>
+      </section>
+
+      <!-- services -->
+      <section id="services" class="m-20px">
+        <div class="servicesheading">
+          <h2>Services by Yogesh Verma Travel Agency</h2>
+          <p>
+            Yogesh Verma Travel Agency offers 7-day trips to Berlin for
+            ₹1,00,000, Singapore for ₹70,000, and New York for ₹1,50,000. Enjoy
+            comfortable travel, great service, and a memorable vacation with us.
+          </p>
+        </div>
+        <div class="card">
+          <div class="cardsofservices">
+            <img src="images/Berlin.png" alt="Berlin" class="imgflex" />
+            <div class="cardsofservicescontent">
+              <h3>Berlin Trip</h3>
+              <p>
+                Enjoy a 7-day fun trip to Berlin with Yogesh Verma Travel Agency
+                for just ₹1,00,000!
+              </p>
+            </div>
+          </div>
+          <div class="cardsofservices">
+            <img src="images/Singapore.jpg" alt="Singapore" class="imgflex" />
+            <div class="cardsofservicescontent">
+              <h3>Singapore Trip</h3>
+              <p>
+                Enjoy a 7-day exciting trip to Singapore with Yogesh Verma
+                Travel Agency for just ₹70,000!
+              </p>
+            </div>
+          </div>
+          <div class="cardsofservices">
+            <img src="images/NewYork.jpg" alt="NewYork" class="imgflex" />
+            <div class="cardsofservicescontent">
+              <h3>NewYork Trip</h3>
+              <p>
+                Enjoy a 7-day amazing trip to New York with Yogesh Verma Travel
+                Agency for just ₹1,50,000!
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- contact -->
+      <section id="contact">
+        <div>
+          <h2>Contact Us</h2>
+          <p>For inquiries and bookings, reach out to us at:</p>
+          <ul>
+            <li>Email: yogeshverma1296@gmail.com</li>
+            <li>Call: +91 84279-23242</li>
+            <li>Location: Vikas Nagar, Rajpura Town(140401), Punjab, India</li>
+          </ul>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55015.777993749056!2d76.5522773632518!3d30.478990097019935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fdc7c202e6489%3A0xf2b1d67562f68349!2sRajpura%2C%20Punjab!5e0!3m2!1sen!2sin!4v1761811955730!5m2!1sen!2sin"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+        <div class="form">
+          <h3>Contact Us Form</h3>
+          <form action="">
+            <div>
+              <label for="fullname">FullName</label>
+              <br />
+              <input type="text" name="fullname" id="fullname" class="formelement" required onblur="uppercase()"/>
+            </div>
+            <div>
+              <label for="phone">Phone Number</label>
+              <br />
+              <input type="tel" name="phone" id="phone" class="formelement" onblur="checkPhone()" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <br />
+              <input type="email" name="email" id="email" class="formelement" required />
+            </div>
+            <div>
+              <label for="address">Address</label>
+              <br />
+              <input type="text" name="address" id="address" class="formelement" required />
+            </div>
+            <div>
+              <label for="inquiry">Inquiry</label>
+              <br />
+              <select name="inquiry" id="inquiry" class="formelement" required>
+                <option value="Berlin Trip">Berlin Trip</option>
+                <option value="Singapore Trip">Singapore Trip</option>
+                <option value="NewYork Trip">NewYork Trip</option>
+              </select>
+            </div>
+            <div>
+              <label for="subject">Subject</label>
+              <br />
+              <input type="text" name="subject" id="subject" class="formelement" required />
+            </div>
+            <div>
+              <label for="message">Message</label>
+              <br />
+              <textarea
+                class="formelement"
+                name="message"
+                id="message"
+                cols="30"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+            <div>
+              <button type="submit" class="formelement">SUBMIT</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2025 Yogesh Verma Travel Agency. All rights reserved.</p>
+    </footer>
+    <!-- External JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
